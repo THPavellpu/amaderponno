@@ -69,6 +69,7 @@ SEO built in: page titles and descriptions (editable per product and category), 
 ## Going live
 
 - Hosting: Vercel's free plan does not allow commercial sites; use a paid plan or your own server. Put the database in a region near Bangladesh (Singapore).
+- Vercel: use `amader-ponno` as the Root Directory if importing the parent folder. Import your private `.env.vercel` file under Project Settings > Environment Variables, confirm `SITE_URL` matches your deployed address, fill in the Cloudinary values, then deploy or redeploy. Keep this file private; the one-time `ADMIN_*` credentials are not needed on Vercel.
 - Set `SITE_URL` to your real address (https://www.amaderponno.com) so links and the sitemap are right. Add the three `CLOUDINARY_*` values. Without them, photos are kept in a local `.data` folder, which is only for trying things out.
 - Set `AUTH_SECRET` and `MONGODB_URI` as environment variables on the host.
 - Before launch: turn on Atlas backups, and keep the Atlas network allow-list as tight as the host allows.
